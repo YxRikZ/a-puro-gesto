@@ -1,0 +1,18 @@
+{
+  "name": "¡A Puro Gesto! — Caras, Gestos y Mimos",
+  "short_name": "A Puro Gesto",
+  "description": "Juego de fiesta multijugador local con tablet y celulares vía código QR",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FDF8EE",
+  "theme_color": "#E11D48",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-canvas: #FDF8EE;
+    --bg-card: #FFFDF9;
+    --ink: #18181B;
+    --ink-muted: #52525B;
+    --fiesta-red: #E11D48;
+    --fiesta-emerald: #059669;
+    --fiesta-amber: #F59E0B;
+    --fiesta-cobalt: #2563EB;
+    --fiesta-orange: #EA580C;
+  }
+
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-canvas);
+    color: var(--ink);
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-y: none;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: 'Bricolage Grotesque', 'Plus Jakarta Sans', system-ui, sans-serif;
+    letter-spacing: -0.025em;
+  }
+}
+
+/* Warm tabletop canvas with subtle paper warmth */
+.fiesta-bg {
+  background-color: #FDF8EE;
+  background-image:
+    radial-gradient(circle at 12% 14%, rgba(251, 191, 36, 0.16) 0%, transparent 38%),
+    radial-gradient(circle at 88% 12%, rgba(225, 29, 72, 0.11) 0%, transparent 34%),
+    radial-gradient(circle at 80% 88%, rgba(13, 148, 136, 0.12) 0%, transparent 40%);
+}
+
+/* Tactile tabletop game card */
+.game-card {
+  background-color: #FFFDF9;
+  border: 2.5px solid #18181B;
+  border-radius: 1.5rem;
+  box-shadow: 0 5px 0 #18181B;
+}
+
+.game-card-sm {
+  background-color: #FFFDF9;
+  border: 2px solid #18181B;
+  border-radius: 1rem;
+  box-shadow: 0 3px 0 #18181B;
+}
+
+/* Tactile chunky party button */
+.game-btn {
+  border: 2.5px solid #18181B;
+  box-shadow: 0 4px 0 #18181B;
+  transition: transform 80ms ease, box-shadow 80ms ease, background-color 150ms ease;
+  cursor: pointer;
+  user-select: none;
+}
+
+.game-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 5px 0 #18181B;
+}
+
+.game-btn:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 #18181B;
+}
+
+.game-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Smooth scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(24, 24, 27, 0.22);
+  border-radius: 999px;
+}
+
+@keyframes pulseUrgent {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.06);
+  }
+}
+
+.animate-urgent {
+  animation: pulseUrgent 0.65s ease-in-out infinite;
+}
